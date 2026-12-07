@@ -1,0 +1,15 @@
+Contest: The 2027 Chaos Forecast Open
+Slug: u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b
+Gate: one entry, 1-140 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-08 01:25 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. In 2027, grocery stores lock the butter behind glass, and the only thing still compounding is the rent. (103 chars) -> CHOSEN
+   -> CHOSEN. A photographable scene (butter behind glass) plus a number-free but exact economic trace (compounding rent); short, memorable, and believable as economics rather than apocalypse cosplay.
+2. By March 2027, a dozen eggs costs $14, your landlord accepts exposure as rent, and the Fed's press conferences are just a man shrugging. (136 chars)
+   -> Three images in one line is one too many; the shrug gag crowds out the scene and the line runs long for 140 characters.
+3. 2027: the dollar buys half a coffee, the stock market opens with a warning label, and your savings account sends you a condolence card. (135 chars)
+   -> The condolence card is a good turn, but 'warning label' and 'half a coffee' are both abstractions; nothing here could be photographed.
+4. 2027: ATMs dispense apologies, mortgages outlive their houses, and 'transitory' is finally retired — to a bunker. (113 chars)
+   -> Clever, but it leans on jargon ('transitory') and a bunker punchline that has been told before; the butter line is fresher.
+5. By 2027, a cart of groceries costs a week's pay, and the economy's official forecast is a shrug emoji. (102 chars)
+   -> True and quotable, yet 'a week's pay' is a statistic, not a scene; the judge's first criterion asks for something you could photograph.
